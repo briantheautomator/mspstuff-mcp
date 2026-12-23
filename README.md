@@ -1,4 +1,6 @@
 # MSPStuff Switchboard: hosted MCP servers for MSPs
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-briantheautomator-mspstuff-mcp-992c7f7b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-briantheautomator-mspstuff-mcp-992c7f7b)
+
 
 Hosted MCP servers for the tools an MSP runs: ConnectWise, NinjaOne, Microsoft 365, SentinelOne, Pax8 and more. Read-only today, every answer traced.
 
